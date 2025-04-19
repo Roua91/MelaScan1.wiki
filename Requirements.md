@@ -1,4 +1,4 @@
-# Medical Clinic Management System – Tabular Requirements
+# MelaScan  
 
 | **Section** | **Feature** | **Details** |
 |-------------|-------------|-------------|
@@ -7,7 +7,7 @@
 |  | Access Control | - Route-based permission<br>- Function-level Flask decorators<br>- Clinic-based data isolation |
 | **2. Clinic Registration & Onboarding** | Application Process | - Collect detailed clinic info<br>- Multi-doctor registration<br>- License upload<br>- Application status tracking |
 |  | Application Review | - Admin dashboard for pending apps<br>- Download/verify documents<br>- Approval/rejection workflow |
-|  | Account Creation | - Auto-create clinic accounts<br>- Generate doctor/admin accounts<br>- Send temporary credentials via email |
+|  | Account Creation | - Auto-create clinic accounts<br>- Generate doctor/admin accounts<br>- Send temporary credentials through track application page |
 | **3. Admin Functionality** | Dashboard | - Total clinics<br>- Pending/approved summaries<br>- Recent registration view |
 |  | Registration Management | - View applications<br>- Download/verify licenses<br>- Approve/reject<br>- View full clinic/doctor details |
 | **4. Local Admin Functionality** | Dashboard | - Doctor & patient count<br>- Recent patients<br>- Quick access tools |
